@@ -1,0 +1,14 @@
+{
+  "repo": "ai-forever/ruRoberta-large",
+  "revision": "a7f24b7854adc71f08e3b976b6dd5f7223485323",
+  "conversion_ref": "refs/pr/2",
+  "model.safetensors": {
+    "byte_count": 1421700742,
+    "sha256": "39fd1e45ab63aac463ced45aa903fceb1f31b4a2aa32b1556781ab8338c5f0ce"
+  },
+  "git_blobs": {
+    "config.json": "f7d5fdf9eaf8b4b80507f8eaa177a828ed5c1025",
+    "merges.txt": "d3c750cd21616221ab1709b60fb8c98d232fe7bb",
+    "vocab.json": "64656b946e82c08ea83e8a7e3854fba65ef26bdb"
+  }
+}
